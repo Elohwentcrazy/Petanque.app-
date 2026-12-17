@@ -1,3 +1,18 @@
+PetanquePRO
+System do obsługi turniejów pétanque, zbudowany po to, żeby organizator nie liczył wszystkiego ręcznie w arkuszach.
+Co potrafi
+•  Baza zawodników i klubów — zaimportowana z publicznych danych rankingowych; struktura bazy jest gotowa i działająca.
+•  Turnieje w systemie szwajcarskim — automatyczne kojarzenie par w kolejnych rundach.
+•  Wyniki i tabela na żywo — organizator wpisuje wyniki meczów, system przelicza klasyfikację.
+•  Tryb offline (PWA) — frontend działa bez internetu, dane zapisują się lokalnie i synchronizują z backendem, gdy sieć wróci.
+•  Backend API — FastAPI + MySQL: zawodnicy, kluby, turnieje, finalizacja wyników i punktów rankingowych.
+•  Import danych z PDF — skrypty czyszczące i importujące rankingi oraz listy klubów do bazy.
+Technologia (uczciwie)
+•  Frontend: statyczny HTML/CSS/JS, PWA (service worker + manifest), dane demo wbudowane w kod na potrzeby trybu offline.
+•  Backend: Python, FastAPI, MySQL.
+•  Skrypty importu: Python + pypdf.
+Status
+To jest działające demo / wersja rozwojowa, nie oficjalny system federacji. Logika turniejowa była testowana na mniejszych składach; test obciążeniowy na dużych turniejach (np. 80 drużyn) jest w planie. Punktacja live działa w zakresie demo — zasady punktowe do finalnego potwierdzenia z regulaminem.
 # Instrukcja Wdrożenia — PetanquePRO
 
 Ten folder zawiera wszystkie niezbędne komponenty potrzebne do uruchomienia i wdrożenia aplikacji **PetanquePRO** na serwerze docelowym.
